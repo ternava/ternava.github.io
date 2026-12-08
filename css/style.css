@@ -47,6 +47,31 @@ main {
   margin-top: 1rem;
 }
 
+.position-details {
+  margin-top: 0.75rem;
+  border-left: 3px solid #ce1126;
+  padding-left: 0.75rem;
+}
+.position-details summary {
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+.position-details-content {
+  margin-top: 0.5rem;
+}
+.position-details-content h3 {
+  margin: 1.25rem 0 0.35rem;
+  font-size: 1rem;
+}
+.position-details-content p {
+  margin: 0.5rem 0;
+}
+.position-contact {
+  font-weight: bold;
+  margin-top: 1rem !important;
+}
+
 /* Prevent underline on the main title link */
 h1 a {
   text-decoration: none;

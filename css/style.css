@@ -47,6 +47,10 @@ main {
   margin-top: 1rem;
 }
 
+.news-list li.archived-news {
+  opacity: 0.55;
+}
+
 .position-details {
   margin-top: 0.75rem;
   border-left: 3px solid #ce1126;

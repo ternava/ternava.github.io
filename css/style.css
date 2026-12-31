@@ -28,8 +28,8 @@ h1, h2 {
   display: inline-block;
   width: 0.24em;
   height: 0.24em;
-  margin-left: 0;
-  vertical-align: -0.24em; /* top edge on the baseline, hanging below it */
+  margin-left: 0.15em;
+  vertical-align: 0.5em;
   background: linear-gradient(to right, #ce1126 0 50%, #000 50% 100%);
 }
 nav {

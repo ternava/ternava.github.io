@@ -227,7 +227,7 @@ li.upcoming strong {
     margin-top: 0;
   }
 
-  /* Disable the 2x zoom on touch screens so it can't cause overflow;
+  /* Disable the 2x zoom on touch screens so it can't cause overflow,
      show the caption permanently instead. */
   .about-image img:hover,
   .about-image img:focus,

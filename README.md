@@ -1,4 +1,4 @@
-# My personal site
+# my personal site
 
 This repository powers my personal site, hosted on GitHub Pages.
 
